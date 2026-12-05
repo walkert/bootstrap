@@ -9,6 +9,7 @@ return {
         local nmap = require("config/utils").nmap
         require('hlslens').setup({
             nearest_only = true,
+            calm_down = true,
         })
         -- `n`/`N` are also mapped in config/mappings.lua as `nzzzv`/`Nzzzv`
         -- (centre the cursor after a jump). Whichever of the two runs last
